@@ -17,14 +17,11 @@ cd my-docs
 
 ## 安装依赖
 
-我们推荐使用 [Bun](https://bun.sh) 或 [pnpm](https://pnpm.io) 来管理依赖，因为它们速度更快。
+我们推荐使用 [Bun](https://bun.sh) 来管理依赖，因为它们速度更快。
 
 ```bash
 # 使用 Bun
 bun install
-
-# 使用 pnpm
-pnpm install
 
 # 使用 npm
 npm install

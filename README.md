@@ -2,7 +2,8 @@
 
 一个基于 VitePress 的中文文档模板，专为追求极致速度和写作体验的开发者打造。
 
-[在线预览](https://vitepress-template.01mvp.com) (示例链接)
+- [在线预览](https://vitepress-template.01mvp.cn)
+- [在线预览-备用链接](vitepress-template-tau.vercel.app)
 
 ## 核心特性
 
@@ -33,7 +34,7 @@ cd my-docs
 
 ### 2. 安装依赖
 
-推荐使用 Bun 或 pnpm：
+推荐使用 Bun 
 
 ```bash
 bun install

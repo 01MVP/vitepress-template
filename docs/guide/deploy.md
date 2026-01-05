@@ -14,7 +14,6 @@ title: 部署指南
 - **Vercel**: [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2F01mvp%2Fvitepress-template)
 - **Netlify**: [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/01mvp/vitepress-template)
 
----
 
 ## 1. 构建项目
 
@@ -30,36 +29,11 @@ npm run docs:build
 
 构建完成后，生成的静态文件位于 `docs/.vitepress/dist` 目录。
 
----
 
 ## 2. 部署平台
 
 ::: tabs
 
-== 腾讯云 EdgeOne
-
-腾讯云 EdgeOne (边缘安全加速平台) 提供了强大的静态页面托管服务 (EdgeOne Pages)，非常适合部署 VitePress 站点。
-
-### 方式一：连接 GitHub 自动部署 (推荐)
-
-1. 在 EdgeOne 控制台新建项目，选择 **连接 Git 仓库**。
-2. 授权 GitHub 并选择你的文档仓库。
-3. 配置构建参数：
-    - **构建命令**: `npm run docs:build`
-    - **输出目录**: `docs/.vitepress/dist`
-4. 点击 **部署**。
-
-### 方式二：使用 CLI 部署
-
-如果你喜欢在终端操作，可以使用 [EdgeOne CLI](https://www.npmjs.com/package/edgeone) 快速部署（参考 [EdgeOne CLI 官方文档](https://pages.edgeone.ai/zh/document/edgeone-cli)）：
-
-```bash
-# 安装并登录
-npx edgeone login
-
-# 部署静态文件
-npx edgeone pages deploy --dir docs/.vitepress/dist
-```
 
 == Vercel
 
@@ -130,6 +104,31 @@ npx wrangler pages deploy docs/.vitepress/dist
 1. 在 GitHub 仓库的 **Settings** -> **Pages** 中，将 **Source** 设置为 **GitHub Actions**。
 2. 在项目根目录创建 `.github/workflows/deploy.yml`（本模板已包含示例，可参考下方）。
 3. 每次 push 到 `main` 分支都会自动触发部署。
+
+== 腾讯云 EdgeOne
+
+腾讯云 EdgeOne (边缘安全加速平台) 提供了强大的静态页面托管服务 (EdgeOne Pages)，非常适合部署 VitePress 站点。
+
+### 方式一：连接 GitHub 自动部署 (推荐)
+
+1. 在 EdgeOne 控制台新建项目，选择 **连接 Git 仓库**。
+2. 授权 GitHub 并选择你的文档仓库。
+3. 配置构建参数：
+    - **构建命令**: `npm run docs:build`
+    - **输出目录**: `docs/.vitepress/dist`
+4. 点击 **部署**。
+
+### 方式二：使用 CLI 部署
+
+如果你喜欢在终端操作，可以使用 [EdgeOne CLI](https://www.npmjs.com/package/edgeone) 快速部署（参考 [EdgeOne CLI 官方文档](https://pages.edgeone.ai/zh/document/edgeone-cli)）：
+
+```bash
+# 安装并登录
+npx edgeone login
+
+# 部署静态文件
+npx edgeone pages deploy --dir docs/.vitepress/dist
+```
 
 :::
 

@@ -10,8 +10,8 @@ hero:
       text: 快速开始
       link: /getting-started
     - theme: alt
-      text: AI 配置指南
-      link: /ai-setup
+      text: 部署指南
+      link: /guide/deploy
 
 features:
   - title: ⚡️ 极致性能

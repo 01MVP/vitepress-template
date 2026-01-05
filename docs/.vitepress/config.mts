@@ -62,8 +62,16 @@ const vitePressConfig = {
     // 导航栏配置
     nav: [
       { text: '首页', link: '/' },
-      { text: '指南', link: '/guide/getting-started' },
+      { text: '快速开始', link: '/getting-started' },
+      { text: 'AI 配置', link: '/ai-setup' },
+      { text: '指南', link: '/guide/introduction' },
       { text: '示例', link: '/markdown-examples' },
+    ],
+
+    // 社交链接
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/01mvp/vitepress-template' },
+      { icon: 'x', link: 'https://twitter.com/01mvp' },
     ],
 
     // 本地化配置
@@ -107,9 +115,6 @@ const vitePressConfig = {
         },
       },
     },
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/01mvp/vitepress-template' },
-    ],
   },
   markdown: {
     image: {

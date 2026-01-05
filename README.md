@@ -1,22 +1,26 @@
 # 01MVP VitePress Template
 
-一个基于 VitePress 的现代化文档模板，专为追求极致速度和写作体验的开发者打造。
+一个基于 VitePress 的中文文档模板，专为追求极致速度和写作体验的开发者打造。
 
 [在线预览](https://vitepress-template.01mvp.com) (示例链接)
 
 ## 为什么选择这个模板？
 
-在构建这个模板之前，我们尝试了市面上几乎所有的文档工具，但它们都有各自的痛点：
+我们更偏向 docs-as-code 的写作方式：本地 Markdown + Git 版本管理，并可以直接在 Cursor / Trae / Claude Code 里编辑。
 
-- **Fumadocs**: 报错信息模糊，格式要求严格，容易打断心流。
-- **Astro**: 框架优秀但配置繁琐，学习曲线较陡。
-- **Nextra**: 依赖老旧的 Page Router，不够直观。
-- **VuePress**: 架构较重，不够轻量。
+下面是偏中立的工具对比（适用场景 / 取舍）：
 
-**VitePress 的优势：**
+- **Notion**: 适合非技术团队快速协作；取舍是本地 IDE/AI 编辑、版本化和目录化能力有限。
+- **Fumadocs**: 适合严格结构化和类型约束；取舍是规则较多、出错定位成本较高。
+- **Astro**: 适合追求强定制能力的站点；取舍是概念和配置更多。
+- **Nextra**: 适合熟悉 Next 生态的人；取舍是与 Next 的路由/版本节奏耦合。
+- **VuePress**: 适合偏 Vue 生态、重插件的项目；取舍是体量和配置成本相对更重。
+
+**VitePress + 本模板更适合：**
 - 🚀 **极速响应**：基于 Vite 的秒级热更新。
-- 📝 **Markdown 友好**：无强制 Front Matter，专注写作。
-- 🛠️ **零配置上手**：开箱即用的最佳实践配置。
+- 📝 **Markdown 友好**：无强制 Front Matter，写作负担低。
+- 🧠 **IDE/AI 友好**：Cursor / Trae / Claude Code 里直接编辑，流程顺滑。
+- 🇨🇳 **中文默认体验**：导航、搜索和 UI 文案已中文化。
 
 ## 核心特性
 
@@ -28,6 +32,7 @@
   - NProgress 进度条
 - **PWA 支持**：可安装到桌面的离线体验。
 - **一键部署**：完美支持腾讯云 EdgeOne Pages。
+- **中文优化**：默认中文 UI 文案与搜索提示，详见 [中文优化](docs/chinese-optimizations.md)。
 
 ## 一键部署
 

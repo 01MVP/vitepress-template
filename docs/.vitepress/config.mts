@@ -64,7 +64,7 @@ const vitePressConfig = {
       { text: '首页', link: '/' },
       { text: '快速开始', link: '/getting-started' },
       { text: 'AI 配置', link: '/ai-setup' },
-      { text: '指南', link: '/guide/introduction' },
+      { text: '指南', link: '/guide/' },
       { text: '示例', link: '/markdown-examples' },
     ],
 

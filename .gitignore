@@ -1,0 +1,33 @@
+temp.md
+
+# Node
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+
+# macOS
+.DS_Store
+
+# VitePress
+docs/.vitepress/dist
+docs/.vitepress/cache
+
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Editor directories and files
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?

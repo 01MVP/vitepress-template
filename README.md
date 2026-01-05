@@ -1,8 +1,8 @@
-# 01MVP VitePress Template
+# 01MVP Docs Starter
 
 > **写给非程序员的知识库方案**：这是一个专为 **AI 辅助写作** 设计的文档模板。你不需要懂编程，配合 Trae / Cursor 等 AI 编辑器，你可以像聊天一样轻松构建属于自己的现代化知识库。
 
-一个基于 VitePress 的中文文档模板，专为追求极致速度和写作体验的开发者及知识工作者打造。
+01MVP Docs Starter 是一个基于 VitePress 的中文文档模板，专为追求极致速度和写作体验的开发者及知识工作者打造。
 
 <p align="center">
   <a href="https://vitepress-template.01mvp.cn" target="_blank">在线预览</a> • 
@@ -50,7 +50,7 @@
 - **🚀 免费的一键发布**：
   支持 Vercel, EdgeOne 等平台。不需要买服务器，不需要懂 Linux，点一下按钮，你的网站就上线了，全球都能访问。
 
-更多技术细节与工具对比（如 Notion, Astro），请查阅 [在线文档](http://vitepress-template.01mvp.cn/guide)。
+更多技术细节与工具对比（如 Notion, Astro），请查阅 [在线文档](http://01mvp-docs-starter.01mvp.cn/guide)。
 
 ## 🚀 一键部署
 
@@ -60,22 +60,34 @@
 
 | 平台 | 部署按钮 | 说明 |
 | :--- | :--- | :--- |
-| **Netlify** | [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/01mvp%2Fvitepress-template) | **国际访问推荐** 🌏 <br> 部署简单，国内大部分地区可直接访问。 |
-| **Vercel** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2F01mvp%2Fvitepress-template) | **开发者首选** 🛠️ <br> *注意：Vercel 提供的默认域名 (`*.vercel.app`) 在国内无法直接访问，你需要在Vercel中绑定自己的域名才行。* |
+| **Netlify** | [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/01mvp%2F01mvp-docs-starter) | **国际访问推荐** 🌏 <br> 部署简单，国内大部分地区可直接访问。 |
+| **Vercel** | [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2F01mvp%2F01mvp-docs-starter) | **开发者首选** 🛠️ <br> *注意：Vercel 提供的默认域名 (`*.vercel.app`) 在国内无法直接访问，你需要在Vercel中绑定自己的域名才行。* |
 | **EdgeOne** | [![](https://img.shields.io/badge/Deploy%20to-EdgeOne-blue?logo=tencent-cloud&logoColor=white)](https://console.cloud.tencent.com/edgeone/pages/new) | **国内访问推荐** 🇨🇳 <br> 腾讯云出品，国内访问速度很快。 |
 
 ## 🏁 快速开始
+
+### 0. 一键创建 (npm create)
+
+发布 `create-01mvp-docs-starter` 后可用：
+
+```bash
+npm create 01mvp-docs-starter@latest my-docs
+# 或
+bun create 01mvp-docs-starter my-docs
+# 或
+bunx create-01mvp-docs-starter@latest my-docs
+```
 
 ### 1. 获取项目
 
 推荐直接 Clone 仓库：
 
 ```bash
-git clone https://github.com/01mvp/vitepress-template.git my-docs
+git clone https://github.com/01mvp/01mvp-docs-starter.git my-docs
 cd my-docs
 ```
 
-或者直接 [下载 ZIP](https://github.com/01mvp/vitepress-template/archive/refs/heads/main.zip) 解压。
+或者直接 [下载 ZIP](https://github.com/01mvp/01mvp-docs-starter/archive/refs/heads/main.zip) 解压。
 
 ### 2. 安装依赖
 

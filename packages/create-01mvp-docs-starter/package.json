@@ -1,0 +1,20 @@
+{
+  "name": "create-01mvp-docs-starter",
+  "version": "0.1.0",
+  "description": "Scaffold a new docs site from the 01MVP Docs Starter template.",
+  "author": "01MVP <contact@01mvp.com>",
+  "license": "MIT",
+  "bin": {
+    "create-01mvp-docs-starter": "bin/create-01mvp-docs-starter.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "dependencies": {
+    "degit": "^2.8.4"
+  }
+}

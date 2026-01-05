@@ -2,8 +2,8 @@
 layout: home
 
 hero:
-  name: "01MVP VitePress Template"
-  text: "中文 VitePress 文档模板"
+  name: "01MVP Docs Starter"
+  text: "中文文档模板"
   tagline: 简单、极速、中文优化、开箱即用。基于 VitePress 构建，为开发者打造的最佳写作体验。
   actions:
     - theme: brand

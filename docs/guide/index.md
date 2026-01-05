@@ -3,7 +3,7 @@ title: 指南
 ---
 # 指南
 
-欢迎阅读 01MVP VitePress Template 指南文档。
+欢迎阅读 01MVP Docs Starter 指南文档。
 
 ## 常用指南
 
@@ -17,4 +17,3 @@ title: 指南
 - [工具对比](./technical/comparison)
 - [中文优化细节](./technical/chinese-optimizations)
 - [侧边栏插件配置](./technical/sidebar-config)
-

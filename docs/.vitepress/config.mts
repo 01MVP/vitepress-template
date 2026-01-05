@@ -7,8 +7,8 @@ import { withSidebar } from 'vitepress-sidebar';
 
 // https://vitepress.dev/reference/site-config
 const vitePressConfig = {
-  title: '01MVP VitePress Template',
-  description: '快速、简单、开箱即用的 VitePress 文档模板',
+  title: '01MVP Docs Starter',
+  description: '快速、简单、开箱即用的中文文档模板',
   lastUpdated: true,
   ignoreDeadLinks: true,
   head: [
@@ -23,9 +23,9 @@ const vitePressConfig = {
         registerType: 'autoUpdate',
         includeAssets: ['pwa-192x192.png', 'pwa-512x512.png'],
         manifest: {
-          name: '01MVP VitePress Template',
-          short_name: '01MVP Docs',
-          description: '快速、简单、开箱即用的 VitePress 文档模板',
+          name: '01MVP Docs Starter',
+          short_name: '01MVP Docs Starter',
+          description: '快速、简单、开箱即用的中文文档模板',
           theme_color: '#111827',
           background_color: '#111827',
           display: 'standalone',
@@ -55,7 +55,7 @@ const vitePressConfig = {
     // https://vitepress.dev/reference/default-theme-config
     editLink: {
       pattern:
-        'https://github.com/01mvp/vitepress-template/edit/main/docs/:path',
+        'https://github.com/01mvp/01mvp-docs-starter/edit/main/docs/:path',
       text: '在 GitHub 上编辑此页',
     },
 
@@ -69,7 +69,7 @@ const vitePressConfig = {
 
     // 社交链接
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/01mvp/vitepress-template' },
+      { icon: 'github', link: 'https://github.com/01mvp/01mvp-docs-starter' },
       { icon: 'x', link: 'https://twitter.com/01mvp' },
     ],
 

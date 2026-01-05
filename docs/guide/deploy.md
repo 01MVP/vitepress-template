@@ -11,8 +11,8 @@ title: 部署指南
 如果你想快速体验，可以使用以下平台的一键部署功能：
 
 - **EdgeOne Pages**: [立即部署](https://console.cloud.tencent.com/edgeone/pages/new) (连接 GitHub 即可)
-- **Vercel**: [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2F01mvp%2Fvitepress-template)
-- **Netlify**: [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/01mvp/vitepress-template)
+- **Vercel**: [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2F01mvp%2F01mvp-docs-starter)
+- **Netlify**: [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/01mvp/01mvp-docs-starter)
 
 
 ## 1. 构建项目

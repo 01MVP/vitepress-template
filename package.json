@@ -1,7 +1,7 @@
 {
-  "name": "01mvp-vitepress-template",
+  "name": "01mvp-docs-starter",
   "version": "1.0.0",
-  "description": "A simple, fast, and opinionated VitePress template for 01MVP.",
+  "description": "A simple, fast, and opinionated docs template for 01MVP.",
   "author": "01MVP <contact@01mvp.com>",
   "license": "MIT",
   "dependencies": {

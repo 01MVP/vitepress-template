@@ -74,8 +74,6 @@
 npm create 01mvp-docs-starter@latest my-docs
 # 或
 bun create 01mvp-docs-starter my-docs
-# 或
-bunx create-01mvp-docs-starter@latest my-docs
 ```
 
 ### 1. 获取项目

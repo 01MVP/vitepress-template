@@ -40,15 +40,7 @@ npm run docs:build
 
 腾讯云 EdgeOne (边缘安全加速平台) 提供了强大的静态页面托管服务 (EdgeOne Pages)，非常适合部署 VitePress 站点。
 
-### 方式一：通过控制台上传 (简单)
-
-1. 登录 [腾讯云 EdgeOne 控制台](https://console.cloud.tencent.com/edgeone)。
-2. 进入 **Pages (页面托管)** 服务。
-3. 点击 **新建项目**。
-4. 选择 **手动上传**。
-5. 将 `docs/.vitepress/dist` 目录下的所有文件打包成 `zip` 压缩包并上传。
-
-### 方式二：连接 GitHub 自动部署 (推荐)
+### 方式一：连接 GitHub 自动部署 (推荐)
 
 1. 在 EdgeOne 控制台新建项目，选择 **连接 Git 仓库**。
 2. 授权 GitHub 并选择你的文档仓库。
@@ -57,9 +49,23 @@ npm run docs:build
     - **输出目录**: `docs/.vitepress/dist`
 4. 点击 **部署**。
 
+### 方式二：使用 CLI 部署
+
+如果你喜欢在终端操作，可以使用 [EdgeOne CLI](https://www.npmjs.com/package/edgeone) 快速部署（参考 [EdgeOne CLI 官方文档](https://pages.edgeone.ai/zh/document/edgeone-cli)）：
+
+```bash
+# 安装并登录
+npx edgeone login
+
+# 部署静态文件
+npx edgeone pages deploy --dir docs/.vitepress/dist
+```
+
 == Vercel
 
 Vercel 是托管 VitePress 站点的首选平台之一，配置简单且性能卓越。
+
+### 方式一：连接 Git 仓库 (推荐)
 
 1. 登录 [Vercel](https://vercel.com)。
 2. 点击 **Add New** -> **Project**。
@@ -68,9 +74,18 @@ Vercel 是托管 VitePress 站点的首选平台之一，配置简单且性能�
 5. 确保 **Output Directory** 设置为 `docs/.vitepress/dist`。
 6. 点击 **Deploy**。
 
+### 方式二：使用 Vercel CLI
+
+```bash
+# 安装并部署
+npx vercel deploy --prod --dir docs/.vitepress/dist
+```
+
 == Netlify
 
 Netlify 同样是优秀的静态站点托管选择。
+
+### 方式一：连接 Git 仓库 (推荐)
 
 1. 登录 [Netlify](https://www.netlify.com/)。
 2. 点击 **Add new site** -> **Import an existing project**。
@@ -79,6 +94,34 @@ Netlify 同样是优秀的静态站点托管选择。
     - **Build command**: `npm run docs:build`
     - **Publish directory**: `docs/.vitepress/dist`
 5. 点击 **Deploy site**。
+
+### 方式二：使用 Netlify CLI
+
+```bash
+# 安装并部署
+npx netlify deploy --prod --dir docs/.vitepress/dist
+```
+
+== Cloudflare Pages
+
+Cloudflare Pages 提供极速的全球分发和简单的部署流程。
+
+### 方式一：连接 Git 仓库 (推荐)
+
+1. 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)。
+2. 进入 **Workers & Pages** -> **Create application** -> **Pages** -> **Connect to Git**。
+3. 选择仓库并配置构建：
+    - **Framework preset**: `VitePress`
+    - **Build command**: `npm run docs:build`
+    - **Build output directory**: `docs/.vitepress/dist`
+4. 点击 **Save and Deploy**。
+
+### 方式二：使用 Wrangler CLI
+
+```bash
+# 使用 Wrangler 部署
+npx wrangler pages deploy docs/.vitepress/dist
+```
 
 == GitHub Pages
 
